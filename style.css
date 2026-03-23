@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #C4A484;
+    margin: 20px;
+}
+
+.menu a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: darkblue;
+    font-weight: bold;
+}
+
+.menu {
+    margin-bottom: 20px;
+}
+
+img {
+    border: 2px solid #333;
+    border-radius: 5px;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
